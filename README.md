@@ -47,4 +47,8 @@ Requires `nc` and `ssh` (from OpenSSH) on the local machine and `lsof` or `netst
 </details>
 
 
+## Related Projects
+
+- [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Cross-platform GUI desktop client for FRP (frpc), making intranet penetration accessible to non-technical users. macOS / Windows. Built with Rust + Tauri v2.
+
 Cat icon by <a href="http://www.freepik.com/" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/free-icon/cat_616596" title="Flaticon">www.flaticon.com</a>
